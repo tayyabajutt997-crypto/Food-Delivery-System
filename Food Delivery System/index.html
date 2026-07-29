@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Delivery System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>🍔 Food Delivery System</h1>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Pizza</h2>
+<p>Price: Rs.1200</p>
+<button onclick="orderFood('Pizza',1200)">Order Now</button>
+</div>
+
+<div class="card">
+<h2>Burger</h2>
+<p>Price: Rs.500</p>
+<button onclick="orderFood('Burger',500)">Order Now</button>
+</div>
+
+<div class="card">
+<h2>Biryani</h2>
+<p>Price: Rs.350</p>
+<button onclick="orderFood('Biryani',350)">Order Now</button>
+</div>
+
+<div class="card">
+<h2>Sandwich</h2>
+<p>Price: Rs.300</p>
+<button onclick="orderFood('Sandwich',300)">Order Now</button>
+</div>
+
+</div>
+
+<h2>Your Order</h2>
+
+<ul id="orderList"></ul>
+
+<h2 id="total">Total: Rs.0</h2>
+
+<script src="script.js"></script>
+
+</body>
+</html>
